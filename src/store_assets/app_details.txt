@@ -1,0 +1,33 @@
+App Title:
+SyncedIn: Gamified Study App
+
+---
+
+Short Description (max 80 characters):
+AI-powered study app with focus mode, quizzes, and collaborative study rooms.
+
+---
+
+Full Description:
+
+Tired of jumping between five different apps just to study? SyncedIn brings everything you need into one focused, gamified learning experience built for high school students.
+
+SyncedIn combines AI-powered study tools, a distraction-blocking Focus Mode, and collaborative study rooms into a single mobile app — so you can stop app-switching and start actually learning.
+
+🤖 AI-Powered Review Materials
+Upload your notes, modules, or handouts and let SyncedIn's built-in Gemini AI instantly generate summaries and quizzes tailored to your content. No more spending hours manually making flashcards or reviewers — just upload and study.
+
+🎮 Gamification That Keeps You Going
+Earn XP, unlock achievement badges, maintain study streaks, and climb leaderboards as you progress. Customize your avatar and spend your rewards at the in-app shop. Every study session feels like a win.
+
+🧘 Focus Mode
+Lock in. SyncedIn's incentivized Focus Mode helps you eliminate digital distractions during study sessions — and rewards you for staying on track. The longer you focus, the more you earn.
+
+🤝 Collaborative Study Rooms
+Create or join study rooms with users for real-time collaborative learning. Whether you're reviewing for a big exam or working through a topic together, SyncedIn makes peer study structured and productive.
+
+📚 All Your Study Tools, One Place
+No more switching between study apps! SyncedIn replaces them all with a unified hub that keeps your focus, progress, and study materials in one place.
+
+Study smarter. Stay focused. Level up.
+Download SyncedIn today.
